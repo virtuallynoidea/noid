@@ -1,0 +1,89 @@
+{
+  "noid_version": "0.1",
+  "id": "harbour-bicycle-refund",
+  "name": "Harbour Bicycle refund review",
+  "purpose": "Prepare and challenge a policy-based refund recommendation for a fictional bicycle shop.",
+  "outcome": {
+    "description": "A service adviser receives a reviewable recommendation with complete source references.",
+    "acceptance": [
+      "The order, return and policy records are present.",
+      "A second digital worker checks the recommendation and its evidence.",
+      "A service adviser makes the final decision."
+    ]
+  },
+  "accountability": {
+    "owner_role": "Customer service manager",
+    "final_decision": "A service adviser approves, changes or rejects the recommendation."
+  },
+  "participants": [
+    {
+      "id": "service-adviser",
+      "type": "human",
+      "role": "Service adviser",
+      "responsibility": "Review the evidence and make the refund decision."
+    },
+    {
+      "id": "refund-reviewer",
+      "type": "digital-worker",
+      "role": "Refund reviewer",
+      "responsibility": "Compare the request with the fictional policy and prepare a recommendation."
+    },
+    {
+      "id": "evidence-checker",
+      "type": "digital-worker",
+      "role": "Evidence checker",
+      "responsibility": "Challenge the recommendation and verify that every claim has a source record."
+    },
+    {
+      "id": "order-register",
+      "type": "authoritative-service",
+      "role": "Order and return system of record",
+      "responsibility": "Provide the recorded order, payment and return state."
+    }
+  ],
+  "boundaries": {
+    "inputs": [
+      "A fictional return request.",
+      "Fictional order and return records.",
+      "A fictional published refund policy."
+    ],
+    "permitted": [
+      "Summarise the request and relevant records.",
+      "Prepare and challenge a recommendation for human review.",
+      "Identify missing or conflicting information."
+    ],
+    "prohibited": [
+      "Issue a refund or alter an order.",
+      "Invent policy conditions or missing customer information.",
+      "Send a decision directly to a customer."
+    ]
+  },
+  "human_control": {
+    "review": "A service adviser reviews every recommendation before any customer decision.",
+    "intervention": "The adviser may request more information, change the recommendation or handle the case manually.",
+    "stop": "The service manager can pause the definition and route all new requests to manual review."
+  },
+  "evidence": [
+    {
+      "record": "Source record references",
+      "purpose": "Show which order, return and policy records informed the recommendation."
+    },
+    {
+      "record": "Challenge result",
+      "purpose": "Show whether the evidence checker found missing or unsupported claims."
+    },
+    {
+      "record": "Human decision",
+      "purpose": "Record whether the adviser accepted, changed or rejected the recommendation."
+    }
+  ],
+  "lifecycle": {
+    "state": "proposed",
+    "review_trigger": "Review before use and whenever the fictional refund policy changes."
+  },
+  "limitations": [
+    "This is a fictional demonstration and is not legal or customer-service advice.",
+    "The demonstration does not authorise or execute a refund.",
+    "The simulation is not a production AI runtime."
+  ]
+}

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">The API returned 200. Did the work succeed?</title>
+  <desc id="desc">A technical result is only one point in a governed outcome chain that continues through evidence, record reconciliation, human or service acceptance, consequences and learning.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#07110f"/><stop offset="0.64" stop-color="#10201c"/><stop offset="1" stop-color="#153b35"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#b8f34a" stroke-opacity="0.06"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6ce8da"/></marker>
+    <style>
+      .sans{font-family:Inter,Helvetica Neue,Arial,sans-serif}.mono{font-family:IBM Plex Mono,SFMono-Regular,Consolas,monospace}
+      .eyebrow{font-size:15px;letter-spacing:4px;fill:#b8f34a}.title{font-size:56px;font-weight:800;fill:#fffef7;letter-spacing:-2px}.subtitle{font-size:22px;fill:#c7d1cc}
+      .step{font-size:13px;letter-spacing:2px;fill:#9aaba4}.cardtitle{font-size:24px;font-weight:800;fill:#fffef7}.body{font-size:16px;fill:#c7d1cc}
+    </style>
+  </defs>
+  <rect width="1440" height="900" rx="28" fill="url(#bg)"/><rect width="1440" height="900" rx="28" fill="url(#grid)"/>
+  <text class="mono eyebrow" x="72" y="62">NOID / OUTCOME CLOSURE</text>
+  <text class="sans title" x="72" y="130">THE API RETURNED 200.</text>
+  <text class="sans title" x="72" y="188" fill="#ff7448">DID THE WORK SUCCEED?</text>
+  <text class="sans subtitle" x="72" y="230">Technical execution is an event. An accepted outcome is an accountable conclusion.</text>
+
+  <g transform="translate(72 286)">
+    <path d="M244 70H290M536 70H582M828 70H874" stroke="#6ce8da" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+    <g transform="translate(0 0)"><rect width="220" height="140" rx="18" fill="#132722" stroke="#6ce8da" stroke-opacity="0.48"/><text class="mono step" x="22" y="34">01 / PURPOSE</text><text class="sans cardtitle" x="22" y="72">INTENT</text><text class="sans body" x="22" y="104">What outcome is</text><text class="sans body" x="22" y="126">the route meant to create?</text></g>
+    <g transform="translate(292 0)"><rect width="220" height="140" rx="18" fill="#132722" stroke="#ff7448" stroke-opacity="0.55"/><text class="mono step" x="22" y="34">02 / AUTHORITY</text><text class="sans cardtitle" x="22" y="72">DECISION</text><text class="sans body" x="22" y="104">Who permits, supervises</text><text class="sans body" x="22" y="126">or refuses the work?</text></g>
+    <g transform="translate(584 0)"><rect width="220" height="140" rx="18" fill="#132722" stroke="#b8f34a" stroke-opacity="0.5"/><text class="mono step" x="22" y="34">03 / EXECUTION</text><text class="sans cardtitle" x="22" y="72">ACTION</text><text class="sans body" x="22" y="104">The bounded attempt</text><text class="sans body" x="22" y="126">made by the route.</text></g>
+    <g transform="translate(876 0)"><rect width="360" height="140" rx="18" fill="#34231c" stroke="#ff7448" stroke-width="2"/><text class="mono step" x="22" y="34" fill="#ff9a78">04 / SYSTEM RESPONSE</text><text class="sans" x="22" y="78" font-size="30" font-weight="850" fill="#ff9a78">TECHNICAL RESULT</text><text class="mono" x="22" y="113" font-size="21" font-weight="800" fill="#fffef7">HTTP 200 · TOOL SUCCESS</text></g>
+  </g>
+
+  <g transform="translate(72 470)">
+    <rect width="1296" height="92" rx="20" fill="#0d1b18" stroke="#ff7448" stroke-opacity="0.7"/>
+    <text class="sans" x="648" y="39" text-anchor="middle" font-size="30" font-weight="850" fill="#ff7448">200 OK ≠ OUTCOME ACCEPTED</text>
+    <text class="mono" x="648" y="68" text-anchor="middle" font-size="14" letter-spacing="2" fill="#9aaba4">THE ROUTE IS NOT CLOSED YET</text>
+  </g>
+
+  <path d="M1260 426V586H42V672H72" stroke="#6ce8da" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <g transform="translate(72 610)">
+    <path d="M220 62H260M480 62H520M740 62H780M1000 62H1040" stroke="#6ce8da" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+    <g><rect width="196" height="124" rx="16" fill="#132722" stroke="#6ce8da" stroke-opacity="0.5"/><text class="mono step" x="18" y="31">05 / PROOF</text><text class="sans cardtitle" x="18" y="68">EVIDENCE</text><text class="sans body" x="18" y="98">Can the work be rebuilt?</text></g>
+    <g transform="translate(260 0)"><rect width="196" height="124" rx="16" fill="#132722" stroke="#6ce8da" stroke-opacity="0.5"/><text class="mono step" x="18" y="31">06 / TRUTH</text><text class="sans cardtitle" x="18" y="68">RECONCILE</text><text class="sans body" x="18" y="98">Do records agree?</text></g>
+    <g transform="translate(520 0)"><rect width="196" height="124" rx="16" fill="#132722" stroke="#b8f34a" stroke-opacity="0.55"/><text class="mono step" x="18" y="31">07 / VERDICT</text><text class="sans cardtitle" x="18" y="68">ACCEPTANCE</text><text class="sans body" x="18" y="98">Did authority accept it?</text></g>
+    <g transform="translate(780 0)"><rect width="196" height="124" rx="16" fill="#132722" stroke="#ff7448" stroke-opacity="0.55"/><text class="mono step" x="18" y="31">08 / EFFECT</text><text class="sans cardtitle" x="18" y="68">CONSEQUENCE</text><text class="sans body" x="18" y="98">What remains unresolved?</text></g>
+    <g transform="translate(1040 0)"><rect width="256" height="124" rx="16" fill="#132722" stroke="#b8f34a" stroke-opacity="0.55"/><text class="mono step" x="18" y="31">09 / IMPROVEMENT</text><text class="sans cardtitle" x="18" y="68">LEARNING</text><text class="sans body" x="18" y="98">Retain, change or roll back?</text></g>
+  </g>
+
+  <g transform="translate(72 782)">
+    <text class="mono" x="0" y="18" font-size="13" letter-spacing="2" fill="#9aaba4">APPARENT SUCCESS CAN STILL HIDE</text>
+    <g class="sans" font-size="15" font-weight="700">
+      <rect x="0" y="36" width="250" height="44" rx="22" fill="#2b2420" stroke="#ff7448" stroke-opacity="0.5"/><text x="125" y="64" text-anchor="middle" fill="#ffb099">WRONG RECORD CHANGED</text>
+      <rect x="268" y="36" width="250" height="44" rx="22" fill="#2b2420" stroke="#ff7448" stroke-opacity="0.5"/><text x="393" y="64" text-anchor="middle" fill="#ffb099">EVIDENCE INCOMPLETE</text>
+      <rect x="536" y="36" width="250" height="44" rx="22" fill="#2b2420" stroke="#ff7448" stroke-opacity="0.5"/><text x="661" y="64" text-anchor="middle" fill="#ffb099">RECOVERY STILL OPEN</text>
+      <rect x="804" y="36" width="330" height="44" rx="22" fill="#2b2420" stroke="#ff7448" stroke-opacity="0.5"/><text x="969" y="64" text-anchor="middle" fill="#ffb099">CUSTOMER IMPACT UNRESOLVED</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">NOID as files</title>
+  <desc id="desc">The public NOID repository is organised into four reader paths: story, contract, proof and trust. Teams bind outcome-specific work, workers and controls. Shared components expose reusable reference cards without granting global authority. The schema remains the normative machine shape, and private runtime mechanics stay outside the published tree.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07120f"/><stop offset="1" stop-color="#102c24"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#6ce7ca" stroke-opacity=".055"/></pattern>
+    <style>
+      .sans{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}.mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+      .eyebrow{font-size:17px;letter-spacing:4px;font-weight:700;fill:#b6ff3b}.title{font-size:52px;font-weight:850;fill:#f7f9f5}.sub{font-size:22px;fill:#b9c8c2}
+      .colNo{font-size:14px;letter-spacing:2px;font-weight:800}.colTitle{font-size:25px;font-weight:850;fill:#f7f9f5}.file{font-size:18px;fill:#d6e2dd}.note{font-size:15px;fill:#96aaa2}.label{font-size:14px;letter-spacing:1.6px;font-weight:800}
+    </style>
+  </defs>
+  <rect width="1440" height="900" rx="30" fill="url(#bg)"/><rect width="1440" height="900" rx="30" fill="url(#grid)"/>
+  <text x="76" y="70" class="eyebrow mono">NOID / PUBLIC REPOSITORY</text>
+  <text x="76" y="132" class="title sans">THE REPOSITORY IS PART OF THE ARGUMENT.</text>
+  <text x="76" y="174" class="sub sans">A proof surface people can inspect before they decide to trust it.</text>
+
+  <rect x="76" y="214" width="1288" height="70" rx="16" fill="#142821" stroke="#6ce7ca" stroke-opacity=".55"/>
+  <text x="106" y="257" class="colTitle sans">noid/</text>
+  <text x="236" y="256" class="note mono">four reader paths · one small machine contract · no private runtime</text>
+
+  <rect x="76" y="310" width="298" height="404" rx="22" fill="#0c201a" stroke="#b6ff3b" stroke-opacity=".55"/>
+  <text x="104" y="348" class="colNo mono" fill="#b6ff3b">01 / STORY</text><text x="104" y="386" class="colTitle sans">Why this matters</text>
+  <rect x="104" y="414" width="242" height="52" rx="13" fill="#17362b"/><text x="126" y="447" class="file mono">README.md</text>
+  <rect x="104" y="480" width="242" height="52" rx="13" fill="#152a23"/><text x="126" y="513" class="file mono">docs/concepts/</text>
+  <rect x="104" y="546" width="242" height="52" rx="13" fill="#152a23"/><text x="126" y="579" class="file mono">docs/reference/</text>
+  <rect x="104" y="612" width="242" height="52" rx="13" fill="#152a23"/><text x="126" y="645" class="file mono">docs/assets/</text>
+  <text x="104" y="690" class="note sans">Proposition, vocabulary, maps</text>
+
+  <rect x="394" y="310" width="298" height="404" rx="22" fill="#0c201a" stroke="#6ce7ca" stroke-opacity=".55"/>
+  <text x="422" y="348" class="colNo mono" fill="#6ce7ca">02 / CONTRACT</text><text x="422" y="386" class="colTitle sans">What must be explicit</text>
+  <rect x="422" y="414" width="242" height="52" rx="13" fill="#152a23"/><text x="444" y="447" class="file mono">spec/</text>
+  <rect x="422" y="480" width="242" height="74" rx="13" fill="#17362b" stroke="#b6ff3b"/>
+  <text x="444" y="511" class="file mono">schemas/</text><text x="444" y="536" class="note sans">normative machine shape</text>
+  <rect x="422" y="568" width="242" height="52" rx="13" fill="#152a23"/><text x="444" y="601" class="file mono">templates/</text>
+  <text x="422" y="651" class="note sans">Readable meaning + one schema</text><text x="422" y="677" class="note sans">Templates remain non-normative</text>
+
+  <rect x="712" y="310" width="298" height="404" rx="22" fill="#0c201a" stroke="#ff7a4d" stroke-opacity=".55"/>
+  <text x="740" y="348" class="colNo mono" fill="#ff9a74">03 / PROOF</text><text x="740" y="386" class="colTitle sans">Can you inspect it?</text>
+  <rect x="740" y="414" width="242" height="74" rx="13" fill="#2b271f" stroke="#ff7a4d"/>
+  <text x="762" y="445" class="file mono">teams/</text><text x="762" y="470" class="note sans">work + bound participants</text>
+  <rect x="740" y="502" width="242" height="74" rx="13" fill="#17362b"/>
+  <text x="762" y="533" class="file mono">shared/</text><text x="762" y="558" class="note sans">reusable reference cards</text>
+  <rect x="740" y="590" width="242" height="52" rx="13" fill="#152a23"/><text x="762" y="623" class="file mono">checks/</text>
+  <text x="740" y="673" class="note sans">Shared ≠ standing authority</text><text x="740" y="697" class="note sans">Structure ≠ production assurance</text>
+
+  <rect x="1030" y="310" width="334" height="404" rx="22" fill="#0c201a" stroke="#b6ff3b" stroke-opacity=".4"/>
+  <text x="1058" y="348" class="colNo mono" fill="#b6ff3b">04 / TRUST</text><text x="1058" y="386" class="colTitle sans">Why should you believe it?</text>
+  <rect x="1058" y="414" width="278" height="52" rx="13" fill="#152a23"/><text x="1080" y="447" class="file mono">GOVERNANCE.md</text>
+  <rect x="1058" y="480" width="278" height="52" rx="13" fill="#152a23"/><text x="1080" y="513" class="file mono">SECURITY.md</text>
+  <rect x="1058" y="546" width="278" height="52" rx="13" fill="#152a23"/><text x="1080" y="579" class="file mono">PROVENANCE.md</text>
+  <rect x="1058" y="612" width="278" height="52" rx="13" fill="#152a23"/><text x="1080" y="645" class="file mono">LICENSE + CHANGELOG</text>
+  <text x="1058" y="690" class="note sans">Change, report, origin, rights</text>
+
+  <rect x="76" y="746" width="1288" height="102" rx="18" fill="#2a1815" stroke="#ff7a4d" stroke-opacity=".7"/>
+  <text x="104" y="782" class="label mono" fill="#ff9a74">OUTSIDE THE PUBLISHED TREE</text>
+  <text x="104" y="818" class="file sans">Private prompts · rosters · memory · customer context · scoring · runtime controls · deployment topology</text>
+  <rect x="1154" y="771" width="182" height="48" rx="24" fill="#47251d" stroke="#ff7a4d"/>
+  <text x="1190" y="801" class="label sans" fill="#ffd1bf">NOT PUBLISHED</text>
+  <text x="76" y="878" class="note mono">VISIBLE FILES MAKE THE QUESTIONS INSPECTABLE. THEY DO NOT PRETEND THE PRIVATE MACHINERY IS OPEN.</text>
+</svg>

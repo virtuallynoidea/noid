@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 820" role="img" aria-labelledby="title desc">
+  <title id="title">Trust has an address</title>
+  <desc id="desc">Trust is scoped to a worker, capability, version, work scope, operating context and risk class, and is informed by outcome, evidence, incident, recovery, cost and drift records.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#07110f"/><stop offset="0.65" stop-color="#10201c"/><stop offset="1" stop-color="#153b35"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#b8f34a" stroke-opacity="0.06"/></pattern>
+    <style>
+      .sans{font-family:Inter,Helvetica Neue,Arial,sans-serif}.mono{font-family:IBM Plex Mono,SFMono-Regular,Consolas,monospace}
+      .eyebrow{font-size:15px;letter-spacing:4px;fill:#b8f34a}.title{font-size:58px;font-weight:800;fill:#fffef7;letter-spacing:-2px}.subtitle{font-size:22px;fill:#c7d1cc}
+      .label{font-size:13px;letter-spacing:2px}.core{font-size:30px;font-weight:850;fill:#07110f}.list{font-size:18px;fill:#c7d1cc}.listhead{font-size:24px;font-weight:800;fill:#fffef7}
+    </style>
+  </defs>
+  <rect width="1440" height="820" rx="28" fill="url(#bg)"/><rect width="1440" height="820" rx="28" fill="url(#grid)"/>
+  <text class="mono eyebrow" x="72" y="62">NOID / SCOPED TRUST</text>
+  <text class="sans title" x="72" y="130">TRUST HAS AN ADDRESS</text>
+  <text class="sans subtitle" x="72" y="172">The same worker can be trusted here, unproven there and prohibited somewhere else.</text>
+
+  <g transform="translate(72 222)">
+    <rect width="738" height="470" rx="30" fill="#13211e" stroke="#ff7448" stroke-opacity="0.68" stroke-width="2"/>
+    <text class="mono label" x="24" y="34" fill="#ff9a78">RISK CLASS</text>
+    <rect x="48" y="50" width="642" height="372" rx="26" fill="#10241f" stroke="#6ce8da" stroke-opacity="0.62" stroke-width="2"/>
+    <text class="mono label" x="72" y="82" fill="#6ce8da">OPERATING CONTEXT</text>
+    <rect x="96" y="98" width="546" height="276" rx="22" fill="#142722" stroke="#b8f34a" stroke-opacity="0.62" stroke-width="2"/>
+    <text class="mono label" x="120" y="130" fill="#b8f34a">WORK SCOPE</text>
+    <rect x="144" y="146" width="450" height="180" rx="20" fill="#13211e" stroke="#9aaba4" stroke-opacity="0.68" stroke-width="2"/>
+    <text class="mono label" x="168" y="178" fill="#c7d1cc">VERSION</text>
+    <rect x="192" y="194" width="354" height="84" rx="18" fill="#163a34" stroke="#6ce8da" stroke-width="2"/>
+    <text class="mono label" x="216" y="226" fill="#6ce8da">CAPABILITY</text>
+    <rect x="320" y="214" width="202" height="48" rx="24" fill="#b8f34a"/>
+    <text class="sans core" x="421" y="248" text-anchor="middle">WORKER</text>
+    <text class="mono" x="369" y="452" text-anchor="middle" font-size="13" letter-spacing="2" fill="#9aaba4">CHANGE THE ADDRESS → REASSESS THE TRUST</text>
+  </g>
+
+  <g transform="translate(866 222)">
+    <rect width="502" height="470" rx="26" fill="#0d1b18" stroke="#345149"/>
+    <text class="sans listhead" x="32" y="54">PERFORMANCE EVIDENCE</text>
+    <text class="mono label" x="32" y="84" fill="#9aaba4">NOT ONE UNIVERSAL SCORE</text>
+    <g class="sans list">
+      <circle cx="42" cy="130" r="6" fill="#b8f34a"/><text x="64" y="137">Accepted outcomes and quality</text>
+      <circle cx="42" cy="178" r="6" fill="#6ce8da"/><text x="64" y="185">Rework, exceptions and intervention</text>
+      <circle cx="42" cy="226" r="6" fill="#6ce8da"/><text x="64" y="233">Evidence and record reconciliation</text>
+      <circle cx="42" cy="274" r="6" fill="#ff7448"/><text x="64" y="281">Incidents, recovery and recurrence</text>
+      <circle cx="42" cy="322" r="6" fill="#b8f34a"/><text x="64" y="329">Latency, capacity and loaded cost</text>
+      <circle cx="42" cy="370" r="6" fill="#ff7448"/><text x="64" y="377">Change, drift and regression</text>
+      <circle cx="42" cy="418" r="6" fill="#6ce8da"/><text x="64" y="425">Human workload and consequence</text>
+    </g>
+  </g>
+
+  <text class="sans" x="72" y="760" font-size="25" font-weight="800" fill="#fffef7">Trust is earned in scope.</text>
+  <text class="sans" x="371" y="760" font-size="25" font-weight="800" fill="#b8f34a">It narrows, expires and can be withdrawn.</text>
+</svg>

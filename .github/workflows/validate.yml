@@ -1,0 +1,39 @@
+name: Validate NOID public contract
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate work definition
+        run: python3 checks/validate.py
+
+      - name: Run deterministic demo
+        run: |
+          python3 teams/harbour-bicycle-refund/run_demo.py > /tmp/noid-receipt.json
+          diff -u teams/harbour-bicycle-refund/expected-output.json /tmp/noid-receipt.json
+
+      - name: Run unit tests
+        run: python3 -m unittest checks/test_validate.py
+
+      - name: Check repository integrity
+        run: python3 checks/check_repository.py

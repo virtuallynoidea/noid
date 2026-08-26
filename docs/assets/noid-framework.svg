@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="820" viewBox="0 0 1440 820" role="img" aria-labelledby="title desc">
+  <title id="title">The NOID framework</title>
+  <desc id="desc">A governed outcome moves from intent and a work definition through a crew, workflow and bounded worker capabilities, then through evidence and human acceptance into governed learning. Only approved change returns to the work definition.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07120f"/>
+      <stop offset="1" stop-color="#102c24"/>
+    </linearGradient>
+    <linearGradient id="lime" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#b6ff3b"/>
+      <stop offset="1" stop-color="#75e68d"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#6ce7ca" stroke-opacity=".055"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#6ce7ca"/>
+    </marker>
+    <style>
+      .sans{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+      .mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+      .eyebrow{font-size:17px;letter-spacing:4px;font-weight:700;fill:#b6ff3b}
+      .title{font-size:51px;font-weight:850;fill:#f7f9f5}
+      .sub{font-size:22px;fill:#b9c8c2}
+      .lane{font-size:15px;letter-spacing:3px;font-weight:800}
+      .nodeTitle{font-size:22px;font-weight:800;fill:#f7f9f5}
+      .nodeText{font-size:16px;fill:#aebdb7}
+      .mini{font-size:15px;font-weight:700;fill:#d8e5df}
+    </style>
+  </defs>
+  <rect width="1440" height="820" rx="30" fill="url(#bg)"/>
+  <rect width="1440" height="820" rx="30" fill="url(#grid)"/>
+
+  <text x="76" y="70" class="eyebrow mono">NOID / PUBLIC FRAMEWORK</text>
+  <text x="76" y="132" class="title sans">THE WORK IS THE SYSTEM.</text>
+  <text x="76" y="173" class="sub sans">A governed outcome is a relationship—not an agent with a bigger prompt.</text>
+
+  <rect x="76" y="218" width="1288" height="148" rx="22" fill="#0c201a" stroke="#b6ff3b" stroke-opacity=".42"/>
+  <text x="104" y="253" class="lane mono" fill="#b6ff3b">01 / DEFINE</text>
+  <rect x="104" y="276" width="285" height="62" rx="14" fill="#152a23" stroke="#5e7a6f"/>
+  <text x="130" y="315" class="nodeTitle sans">Accepted outcome</text>
+  <path d="M403 307H489" stroke="#6ce7ca" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="504" y="264" width="432" height="86" rx="16" fill="#17362b" stroke="url(#lime)" stroke-width="2"/>
+  <text x="532" y="300" class="nodeTitle sans">Work definition</text>
+  <text x="532" y="328" class="nodeText sans">participants · boundaries · controls · evidence · lifecycle</text>
+  <path d="M950 307H1042" stroke="#6ce7ca" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="1057" y="276" width="279" height="62" rx="14" fill="#152a23" stroke="#5e7a6f"/>
+  <text x="1083" y="315" class="nodeTitle sans">Human authority</text>
+
+  <rect x="76" y="390" width="1288" height="166" rx="22" fill="#0b1c18" stroke="#6ce7ca" stroke-opacity=".32"/>
+  <text x="104" y="426" class="lane mono" fill="#6ce7ca">02 / DELIVER</text>
+  <rect x="104" y="451" width="210" height="72" rx="15" fill="#152a23" stroke="#42675b"/>
+  <text x="130" y="484" class="nodeTitle sans">Crew</text>
+  <text x="130" y="508" class="nodeText sans">shared purpose</text>
+  <path d="M328 487H386" stroke="#6ce7ca" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="401" y="451" width="230" height="72" rx="15" fill="#152a23" stroke="#42675b"/>
+  <text x="427" y="484" class="nodeTitle sans">Workflow</text>
+  <text x="427" y="508" class="nodeText sans">hand-offs · gates</text>
+  <path d="M645 487H703" stroke="#6ce7ca" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="718" y="438" width="425" height="98" rx="17" fill="#142821" stroke="#6ce7ca"/>
+  <text x="744" y="474" class="nodeTitle sans">Bounded contribution</text>
+  <rect x="744" y="492" width="112" height="28" rx="14" fill="#1e4134"/><text x="770" y="512" class="mini sans">worker</text>
+  <rect x="868" y="492" width="96" height="28" rx="14" fill="#1e4134"/><text x="891" y="512" class="mini sans">skill</text>
+  <rect x="976" y="492" width="94" height="28" rx="14" fill="#1e4134"/><text x="1000" y="512" class="mini sans">tool</text>
+  <path d="M1157 487H1215" stroke="#6ce7ca" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="1230" y="451" width="106" height="72" rx="15" fill="#152a23" stroke="#42675b"/>
+  <text x="1251" y="484" class="nodeTitle sans">Result</text>
+  <text x="1251" y="508" class="nodeText sans">not closure</text>
+
+  <rect x="76" y="580" width="1288" height="160" rx="22" fill="#0c201a" stroke="#ff7a4d" stroke-opacity=".35"/>
+  <text x="104" y="616" class="lane mono" fill="#ff9a74">03 / PROVE + IMPROVE</text>
+  <rect x="104" y="643" width="222" height="65" rx="15" fill="#152a23" stroke="#42675b"/>
+  <text x="130" y="683" class="nodeTitle sans">Evidence</text>
+  <path d="M340 676H419" stroke="#6ce7ca" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="434" y="630" width="288" height="91" rx="16" fill="#172d25" stroke="#ff7a4d"/>
+  <text x="460" y="670" class="nodeTitle sans">Human acceptance</text>
+  <text x="460" y="696" class="nodeText sans">decision · consequence · exception</text>
+  <path d="M736 676H815" stroke="#6ce7ca" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="830" y="643" width="252" height="65" rx="15" fill="#152a23" stroke="#42675b"/>
+  <text x="856" y="683" class="nodeTitle sans">Governed learning</text>
+  <path d="M1096 676H1180" stroke="#b6ff3b" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="1195" y="643" width="141" height="65" rx="15" fill="#213824" stroke="#b6ff3b"/>
+  <text x="1221" y="671" class="mini sans">APPROVED</text>
+  <text x="1221" y="694" class="mini sans">CHANGE</text>
+
+  <path d="M1265 630V600C1265 570 1235 563 1197 563H720V357" fill="none" stroke="#b6ff3b" stroke-width="3" stroke-dasharray="10 9" marker-end="url(#arrow)"/>
+  <text x="930" y="591" class="mini mono" fill="#b6ff3b">ONLY APPROVED CHANGE RETURNS</text>
+
+  <circle cx="44" cy="292" r="7" fill="#b6ff3b" filter="url(#glow)"/>
+  <circle cx="44" cy="473" r="7" fill="#6ce7ca" filter="url(#glow)"/>
+  <circle cx="44" cy="661" r="7" fill="#ff7a4d" filter="url(#glow)"/>
+  <text x="76" y="785" class="mini mono" fill="#8da69d">CONTEXT FLOWS DOWN / EVIDENCE TRAVELS UP / ACCOUNTABILITY REMAINS HUMAN</text>
+</svg>

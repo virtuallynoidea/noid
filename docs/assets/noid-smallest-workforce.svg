@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="840" viewBox="0 0 1440 840" role="img" aria-labelledby="title desc">
+  <title id="title">The smallest useful workforce</title>
+  <desc id="desc">A fictional refund case moves to a refund reviewer who prepares a recommendation, then an evidence checker who challenges it, then a service adviser who makes the accountable human decision, and finally an authoritative order register that transacts only after that decision. Evidence from the workers and human is captured in one receipt.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07120f"/><stop offset="1" stop-color="#102c24"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#6ce7ca" stroke-opacity=".055"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#6ce7ca"/></marker>
+    <marker id="arrowLime" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#b6ff3b"/></marker>
+    <style>
+      .sans{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}.mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+      .eyebrow{font-size:17px;letter-spacing:4px;font-weight:700;fill:#b6ff3b}.title{font-size:52px;font-weight:850;fill:#f7f9f5}.sub{font-size:22px;fill:#b9c8c2}
+      .role{font-size:14px;letter-spacing:2px;font-weight:800}.name{font-size:23px;font-weight:850;fill:#f7f9f5}.job{font-size:17px;fill:#b7c7c0}.boundary{font-size:15px;font-weight:700}.chip{font-size:14px;letter-spacing:1.4px;font-weight:800}
+    </style>
+  </defs>
+  <rect width="1440" height="840" rx="30" fill="url(#bg)"/><rect width="1440" height="840" rx="30" fill="url(#grid)"/>
+  <text x="76" y="70" class="eyebrow mono">NOID / SYNTHETIC DEMO</text>
+  <text x="76" y="132" class="title sans">THE SMALLEST USEFUL WORKFORCE.</text>
+  <text x="76" y="174" class="sub sans">Two bounded digital workers. One accountable human. One authoritative service.</text>
+
+  <rect x="76" y="222" width="1288" height="94" rx="20" fill="#0d211b" stroke="#42675b"/>
+  <rect x="104" y="243" width="198" height="52" rx="26" fill="#182d25" stroke="#6ce7ca"/><text x="132" y="276" class="chip sans" fill="#d9f8ef">FICTIONAL CASE</text>
+  <path d="M318 269H370" stroke="#6ce7ca" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="390" y="263" class="name sans">Harbour Bicycle Co.</text><text x="390" y="289" class="job sans">Refund request enters a governed review—not an autonomous transaction.</text>
+  <rect x="1124" y="243" width="212" height="52" rx="26" fill="#3a241e" stroke="#ff7a4d"/><text x="1152" y="276" class="chip sans" fill="#ffd1bf">TRANSACTION: FALSE</text>
+
+  <rect x="76" y="352" width="286" height="232" rx="22" fill="#0c201a" stroke="#6ce7ca"/>
+  <text x="104" y="391" class="role mono" fill="#6ce7ca">DIGITAL WORKER / 01</text>
+  <text x="104" y="432" class="name sans">Refund reviewer</text>
+  <text x="104" y="468" class="job sans">Compare the fictional policy.</text><text x="104" y="494" class="job sans">Prepare a recommendation.</text>
+  <rect x="104" y="522" width="230" height="38" rx="19" fill="#143028" stroke="#ff7a4d" stroke-opacity=".7"/><text x="124" y="547" class="boundary sans" fill="#ffb79d">CANNOT APPROVE OR REFUND</text>
+
+  <path d="M376 468H420" stroke="#6ce7ca" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="434" y="352" width="286" height="232" rx="22" fill="#0c201a" stroke="#6ce7ca"/>
+  <text x="462" y="391" class="role mono" fill="#6ce7ca">DIGITAL WORKER / 02</text>
+  <text x="462" y="432" class="name sans">Evidence checker</text>
+  <text x="462" y="468" class="job sans">Challenge the recommendation.</text><text x="462" y="494" class="job sans">Verify every claim has a source.</text>
+  <rect x="462" y="522" width="230" height="38" rx="19" fill="#143028" stroke="#ff7a4d" stroke-opacity=".7"/><text x="483" y="547" class="boundary sans" fill="#ffb79d">CANNOT APPROVE OR INVENT</text>
+
+  <path d="M734 468H778" stroke="#6ce7ca" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="792" y="338" width="286" height="260" rx="22" fill="#172d25" stroke="#ff7a4d" stroke-width="2"/>
+  <text x="820" y="379" class="role mono" fill="#ff9a74">ACCOUNTABLE HUMAN</text>
+  <text x="820" y="422" class="name sans">Service adviser</text>
+  <text x="820" y="460" class="job sans">Review the evidence.</text><text x="820" y="486" class="job sans">Make the final decision.</text>
+  <rect x="820" y="520" width="230" height="48" rx="24" fill="#43251d" stroke="#ff7a4d"/><text x="848" y="550" class="chip sans" fill="#ffd1bf">DECISION AUTHORITY</text>
+
+  <path d="M1092 468H1136" stroke="#b6ff3b" stroke-width="3" marker-end="url(#arrowLime)"/>
+  <rect x="1150" y="352" width="214" height="232" rx="22" fill="#142821" stroke="#b6ff3b"/>
+  <text x="1178" y="391" class="role mono" fill="#b6ff3b" style="font-size:12px">AUTHORITATIVE SERVICE</text>
+  <text x="1178" y="432" class="name sans">Order register</text>
+  <text x="1178" y="468" class="job sans">Supply recorded state.</text><text x="1178" y="494" class="job sans">Transact after decision.</text>
+  <rect x="1178" y="522" width="158" height="38" rx="19" fill="#213824"/><text x="1201" y="547" class="boundary sans" fill="#dfffb0">SYSTEM OF RECORD</text>
+
+  <path d="M219 584V644M577 584V644M935 598V644" stroke="#6ce7ca" stroke-width="3" stroke-dasharray="8 7"/>
+  <path d="M219 644H935" stroke="#6ce7ca" stroke-width="3"/>
+  <path d="M577 644V681" stroke="#6ce7ca" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="358" y="696" width="438" height="82" rx="18" fill="#17362b" stroke="#6ce7ca"/>
+  <text x="388" y="729" class="role mono" fill="#6ce7ca">ONE SHARED EVIDENCE RECEIPT</text>
+  <text x="388" y="758" class="job sans" style="font-size:16px">recommendation · challenge · human decision · outcome</text>
+  <rect x="840" y="696" width="524" height="82" rx="18" fill="#2a1815" stroke="#ff7a4d" stroke-opacity=".8"/>
+  <text x="870" y="729" class="chip mono" fill="#ff9a74">THE LIMITATION IS THE POINT</text>
+  <text x="870" y="758" class="name sans">No digital worker can complete the transaction.</text>
+  <text x="76" y="816" class="chip mono" fill="#8fa89e">PREPARE → CHALLENGE → DECIDE → TRANSACT / ONE ACCOUNTABLE ROUTE</text>
+</svg>

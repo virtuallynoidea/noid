@@ -1,0 +1,51 @@
+# NOID licence scope
+
+Copyright 2026 Benjamin Johnson. Published through VirtuallyNoIdea.
+
+NOID uses two licences because executable material and explanatory material
+serve different purposes.
+
+## Apache License 2.0
+
+The following software and machine-readable material is licensed under the
+Apache License, Version 2.0 (`Apache-2.0`):
+
+- `checks/`;
+- `schemas/`;
+- `.github/workflows/`;
+- Python and JSON files under `teams/`; and
+- any future source file that explicitly declares `SPDX-License-Identifier:
+  Apache-2.0`.
+
+The complete terms are in [`LICENSES/Apache-2.0.txt`](LICENSES/Apache-2.0.txt).
+
+## Creative Commons Attribution 4.0
+
+Unless a file states otherwise, the human-readable specification,
+documentation, Markdown templates, diagrams and original repository artwork
+are licensed under the Creative Commons Attribution 4.0 International licence
+(`CC BY 4.0`).
+
+This includes the root Markdown files, `spec/`, `docs/`, `templates/`, the
+contribution templates under `.github/` and the Markdown cards under `teams/`
+and `shared/`.
+
+The complete terms are in
+[`LICENSES/CC-BY-4.0.txt`](LICENSES/CC-BY-4.0.txt). The canonical licence page
+is <https://creativecommons.org/licenses/by/4.0/>.
+
+When sharing or adapting this material, credit:
+
+> NOID by Benjamin Johnson, published through VirtuallyNoIdea, licensed under
+> CC BY 4.0. Indicate if changes were made.
+
+## Exclusions
+
+These licences do not grant rights to use the NOID or VirtuallyNoIdea names,
+logos or visual identity except as reasonably required for attribution and to
+describe the origin of the material. They do not imply endorsement,
+certification or authority to act.
+
+Third-party standards and names mentioned for compatibility or context remain
+the property of their respective owners. The licence texts themselves retain
+their original legal status.

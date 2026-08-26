@@ -1,0 +1,29 @@
+name: Question or challenge
+description: Ask about the public NOID contract, language or synthetic example.
+title: "[Question] "
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Keep employer, customer, partner and confidential information out of
+        public issues. Use fictional examples where context is needed.
+  - type: textarea
+    id: question
+    attributes:
+      label: What are you trying to understand or challenge?
+      description: Name the relevant public file, term or example where possible.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Public-safe context
+      description: Add only context you have the right to share publicly.
+  - type: checkboxes
+    id: boundary
+    attributes:
+      label: Public boundary
+      options:
+        - label: I have removed confidential, personal and customer information.
+          required: true

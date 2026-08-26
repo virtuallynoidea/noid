@@ -1,0 +1,35 @@
+name: Public contract change
+description: Propose a bounded change to the specification, schema or example.
+title: "[Proposal] "
+labels: [proposal]
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Intended outcome
+      description: What becomes clearer, safer or more useful if this changes?
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Proposed public change
+      description: Identify affected files and compatibility impact.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and limitations
+      description: Separate sources, assumptions and design propositions.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: I have the right to submit this material.
+          required: true
+        - label: The proposal contains no confidential or customer information.
+          required: true
+        - label: I understand that schema changes require examples, tests and review.
+          required: true

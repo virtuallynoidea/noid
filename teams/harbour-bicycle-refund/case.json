@@ -1,0 +1,22 @@
+{
+  "case_id": "fictional-return-001",
+  "request": {
+    "requested_outcome": "Refund review",
+    "reason": "The bicycle helmet was the wrong size."
+  },
+  "order_record": {
+    "reference": "fictional-order-1042",
+    "days_since_purchase": 12,
+    "item": "Commuter bicycle helmet"
+  },
+  "return_record": {
+    "reference": "fictional-return-1042",
+    "condition": "unused"
+  },
+  "policy_record": {
+    "reference": "fictional-policy-v1",
+    "summary": "Unused items may be considered for refund within 30 days.",
+    "maximum_days": 30,
+    "required_condition": "unused"
+  }
+}

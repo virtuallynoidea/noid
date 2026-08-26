@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 820" role="img" aria-labelledby="title desc">
+  <title id="title">The right to act</title>
+  <desc id="desc">Four independent checks for identity, authority, capability and current conditions must pass before confidence, trust and assurance can inform a decision to proceed, supervise, reroute or block.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#07110f"/>
+      <stop offset="0.62" stop-color="#10201c"/>
+      <stop offset="1" stop-color="#153b35"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#b8f34a" stroke-opacity="0.06"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#6ce8da"/>
+    </marker>
+    <style>
+      .sans{font-family:Inter,Helvetica Neue,Arial,sans-serif}.mono{font-family:IBM Plex Mono,SFMono-Regular,Consolas,monospace}
+      .eyebrow{font-size:15px;letter-spacing:4px;fill:#b8f34a}.title{font-size:58px;font-weight:800;fill:#fffef7;letter-spacing:-2px}
+      .subtitle{font-size:22px;fill:#c7d1cc}.step{font-size:15px;letter-spacing:2px;fill:#9aaba4}.cardtitle{font-size:28px;font-weight:750;fill:#fffef7}
+      .question{font-size:18px;fill:#c7d1cc}.chip{font-size:13px;font-weight:700;letter-spacing:1px}.small{font-size:15px;fill:#9aaba4}
+    </style>
+  </defs>
+  <rect width="1440" height="820" rx="28" fill="url(#bg)"/>
+  <rect width="1440" height="820" rx="28" fill="url(#grid)"/>
+
+  <text class="mono eyebrow" x="72" y="62">NOID / DECISION CONTROL</text>
+  <text class="sans title" x="72" y="130">THE RIGHT TO ACT</text>
+  <text class="sans subtitle" x="72" y="172">Access gets a worker to the door. It does not decide whether the worker should walk through it.</text>
+
+  <g transform="translate(72 218)">
+    <rect width="820" height="112" rx="18" fill="#132722" stroke="#6ce8da" stroke-opacity="0.55"/>
+    <circle cx="48" cy="56" r="22" fill="#6ce8da"/><text class="mono" x="48" y="62" text-anchor="middle" font-size="16" font-weight="800" fill="#07110f">01</text>
+    <text class="mono step" x="92" y="38">RECOGNITION</text><text class="sans cardtitle" x="92" y="73">IDENTITY</text>
+    <text class="sans question" x="330" y="64">Is this the worker and principal we think it is?</text>
+    <rect x="704" y="37" width="82" height="38" rx="19" fill="#163a34" stroke="#6ce8da"/><text class="mono chip" x="745" y="61" text-anchor="middle" fill="#6ce8da">VERIFY</text>
+  </g>
+  <g transform="translate(72 346)">
+    <rect width="820" height="112" rx="18" fill="#132722" stroke="#ff7448" stroke-opacity="0.65"/>
+    <circle cx="48" cy="56" r="22" fill="#ff7448"/><text class="mono" x="48" y="62" text-anchor="middle" font-size="16" font-weight="800" fill="#07110f">02</text>
+    <text class="mono step" x="92" y="38">DECISION RIGHTS</text><text class="sans cardtitle" x="92" y="73">AUTHORITY</text>
+    <text class="sans question" x="330" y="64">May it perform this exact action, here and now?</text>
+    <rect x="704" y="37" width="82" height="38" rx="19" fill="#3a251c" stroke="#ff7448"/><text class="mono chip" x="745" y="61" text-anchor="middle" fill="#ff9a78">GRANT</text>
+  </g>
+  <g transform="translate(72 474)">
+    <rect width="820" height="112" rx="18" fill="#132722" stroke="#b8f34a" stroke-opacity="0.58"/>
+    <circle cx="48" cy="56" r="22" fill="#b8f34a"/><text class="mono" x="48" y="62" text-anchor="middle" font-size="16" font-weight="800" fill="#07110f">03</text>
+    <text class="mono step" x="92" y="38">QUALIFICATION</text><text class="sans cardtitle" x="92" y="73">CAPABILITY</text>
+    <text class="sans question" x="330" y="64">Is this version qualified for this work and risk?</text>
+    <rect x="704" y="37" width="82" height="38" rx="19" fill="#283a18" stroke="#b8f34a"/><text class="mono chip" x="745" y="61" text-anchor="middle" fill="#b8f34a">PROVE</text>
+  </g>
+  <g transform="translate(72 602)">
+    <rect width="820" height="112" rx="18" fill="#132722" stroke="#6ce8da" stroke-opacity="0.55"/>
+    <circle cx="48" cy="56" r="22" fill="#6ce8da"/><text class="mono" x="48" y="62" text-anchor="middle" font-size="16" font-weight="800" fill="#07110f">04</text>
+    <text class="mono step" x="92" y="38">TASK-TIME READINESS</text><text class="sans cardtitle" x="92" y="73">CURRENT CONDITIONS</text>
+    <text class="sans question" x="440" y="52" font-size="16">Are context, evidence, controls,</text><text class="sans question" x="440" y="76" font-size="16">human fallback and recovery ready?</text>
+    <rect x="720" y="37" width="66" height="38" rx="19" fill="#163a34" stroke="#6ce8da"/><text class="mono chip" x="753" y="61" text-anchor="middle" fill="#6ce8da">CHECK</text>
+  </g>
+
+  <path d="M920 274H966V658H920" fill="none" stroke="#ff7448" stroke-width="2" stroke-dasharray="7 7"/>
+  <text class="mono" x="944" y="446" text-anchor="middle" transform="rotate(-90 944 446)" font-size="13" letter-spacing="2" fill="#ff9a78">ANY FAILURE</text>
+  <path d="M892 658H1010" fill="none" stroke="#6ce8da" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <g transform="translate(1010 218)">
+    <rect width="358" height="496" rx="22" fill="#0d1b18" stroke="#b8f34a" stroke-opacity="0.5"/>
+    <text class="mono step" x="30" y="44">ONLY WHEN ALL FOUR PASS</text>
+    <text class="sans" x="30" y="84" font-size="28" font-weight="800" fill="#fffef7">ASSESS THE WORK</text>
+    <text class="sans" x="30" y="113" font-size="28" font-weight="800" fill="#b8f34a">NOW</text>
+    <rect x="30" y="135" width="298" height="110" rx="16" fill="#142722" stroke="#6ce8da" stroke-opacity="0.45"/>
+    <text class="sans" x="54" y="170" font-size="20" font-weight="750" fill="#6ce8da">CONFIDENCE</text>
+    <text class="sans" x="54" y="198" font-size="20" font-weight="750" fill="#b8f34a">TRUST</text>
+    <text class="sans" x="54" y="226" font-size="20" font-weight="750" fill="#fffef7">ASSURANCE</text>
+    <text class="mono step" x="30" y="274">DECISION — NOT A SCORE</text>
+    <g class="sans" font-size="17" font-weight="750">
+      <rect x="30" y="294" width="142" height="54" rx="13" fill="#263a18" stroke="#b8f34a"/><text x="101" y="328" text-anchor="middle" fill="#b8f34a">PROCEED</text>
+      <rect x="186" y="294" width="142" height="54" rx="13" fill="#143b36" stroke="#6ce8da"/><text x="257" y="328" text-anchor="middle" fill="#6ce8da">SUPERVISE</text>
+      <rect x="30" y="362" width="142" height="54" rx="13" fill="#232b28" stroke="#9aaba4"/><text x="101" y="396" text-anchor="middle" fill="#c7d1cc">REROUTE</text>
+      <rect x="186" y="362" width="142" height="54" rx="13" fill="#3a251c" stroke="#ff7448"/><text x="257" y="396" text-anchor="middle" fill="#ff9a78">BLOCK</text>
+    </g>
+    <line x1="30" y1="448" x2="328" y2="448" stroke="#345149"/>
+    <text class="sans small" x="30" y="470" font-size="14">Every decision retains an accountable</text><text class="sans small" x="30" y="490" font-size="14">human route and an evidence obligation.</text>
+  </g>
+
+  <text class="sans" x="72" y="774" font-size="24" font-weight="800" fill="#fffef7"><tspan>A score can inform a decision. </tspan><tspan fill="#ff7448">It can never manufacture authority.</tspan></text>
+</svg>

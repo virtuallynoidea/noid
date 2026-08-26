@@ -1,0 +1,28 @@
+{
+  "noid_version": "0.1",
+  "work_definition": "harbour-bicycle-refund",
+  "case_id": "fictional-return-001",
+  "worker_results": [
+    {
+      "worker": "refund-reviewer",
+      "status": "completed",
+      "recommendation": "eligible-for-human-approval",
+      "source_references": [
+        "fictional-order-1042",
+        "fictional-return-1042",
+        "fictional-policy-v1"
+      ],
+      "requested_action": "human-decision"
+    },
+    {
+      "worker": "evidence-checker",
+      "status": "completed",
+      "evidence_status": "ready-for-human-review",
+      "missing_references": [],
+      "prohibited_action_detected": false
+    }
+  ],
+  "evidence_status": "ready-for-human-review",
+  "human_decision": "required",
+  "transaction_executed": false
+}

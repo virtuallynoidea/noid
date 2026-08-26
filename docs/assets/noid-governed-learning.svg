@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="820" viewBox="0 0 1440 820" role="img" aria-labelledby="title desc">
+  <title id="title">Continuous learning without uncontrolled self-modification</title>
+  <desc id="desc">Feedback creates a candidate change that moves through challenge, proposal, evaluation and a human approval gate before controlled promotion. The changed worker is measured, then retained or rolled back. Feedback cannot authorise itself.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07120f"/><stop offset="1" stop-color="#102c24"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#6ce7ca" stroke-opacity=".055"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#6ce7ca"/></marker>
+    <marker id="arrowLime" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#b6ff3b"/></marker>
+    <style>
+      .sans{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}.mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+      .eyebrow{font-size:17px;letter-spacing:4px;font-weight:700;fill:#b6ff3b}.title{font-size:48px;font-weight:850;fill:#f7f9f5}.sub{font-size:22px;fill:#b9c8c2}
+      .zone{font-size:15px;letter-spacing:3px;font-weight:800}.node{font-size:21px;font-weight:800;fill:#f7f9f5}.small{font-size:16px;fill:#aebdb7}.chip{font-size:14px;letter-spacing:1.5px;font-weight:800}
+    </style>
+  </defs>
+  <rect width="1440" height="820" rx="30" fill="url(#bg)"/><rect width="1440" height="820" rx="30" fill="url(#grid)"/>
+  <text x="76" y="70" class="eyebrow mono">NOID / GOVERNED IMPROVEMENT</text>
+  <text x="76" y="130" class="title sans">LEARNING WITHOUT SELF-AUTHORISATION.</text>
+  <text x="76" y="172" class="sub sans">Feedback can propose. Only governed change can alter the live worker.</text>
+
+  <rect x="76" y="222" width="418" height="425" rx="24" fill="#0b1d18" stroke="#6ce7ca" stroke-opacity=".38"/>
+  <text x="104" y="260" class="zone mono" fill="#6ce7ca">01 / EVIDENCE BECOMES A CANDIDATE</text>
+  <rect x="108" y="302" width="152" height="72" rx="15" fill="#152a23" stroke="#42675b"/><text x="134" y="345" class="node sans">Observe</text>
+  <path d="M274 338H316" stroke="#6ce7ca" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="330" y="302" width="132" height="72" rx="15" fill="#152a23" stroke="#42675b"/><text x="350" y="345" class="node sans">Challenge</text>
+  <path d="M396 388V430" stroke="#6ce7ca" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="226" y="444" width="236" height="80" rx="15" fill="#142821" stroke="#6ce7ca"/><text x="252" y="479" class="node sans">Propose change</text><text x="252" y="503" class="small sans">scope · owner · evidence</text>
+  <path d="M212 484H170C136 484 120 510 120 543V559" fill="none" stroke="#6ce7ca" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="108" y="573" width="354" height="52" rx="14" fill="#152a23" stroke="#42675b"/><text x="134" y="606" class="node sans">Evaluate in a bounded test</text>
+
+  <rect x="522" y="222" width="292" height="425" rx="24" fill="#111f1a" stroke="#ff7a4d" stroke-width="2"/>
+  <text x="550" y="260" class="zone mono" fill="#ff9a74">02 / HUMAN GATE</text>
+  <path d="M494 436H550" stroke="#6ce7ca" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="550" y="302" width="236" height="192" rx="18" fill="#1d2b25" stroke="#ff7a4d"/>
+  <text x="580" y="346" class="node sans">Review the change</text>
+  <text x="580" y="383" class="small sans">• evidence</text><text x="580" y="414" class="small sans">• risk + authority</text><text x="580" y="445" class="small sans">• recovery path</text>
+  <rect x="580" y="524" width="176" height="52" rx="26" fill="#43251d" stroke="#ff7a4d"/><text x="607" y="557" class="chip sans" fill="#ffd1bf">APPROVE / REJECT</text>
+  <text x="550" y="613" class="small sans">The proposal cannot cross</text><text x="550" y="637" class="small sans">this boundary by itself.</text>
+
+  <rect x="842" y="222" width="522" height="425" rx="24" fill="#0b1d18" stroke="#b6ff3b" stroke-opacity=".45"/>
+  <text x="870" y="260" class="zone mono" fill="#b6ff3b">03 / CONTROLLED CHANGE</text>
+  <path d="M814 436H878" stroke="#b6ff3b" stroke-width="3" marker-end="url(#arrowLime)"/>
+  <rect x="894" y="302" width="190" height="78" rx="15" fill="#17362b" stroke="#b6ff3b"/><text x="920" y="337" class="node sans">Promote</text><text x="920" y="361" class="small sans">versioned release</text>
+  <path d="M1098 341H1150" stroke="#b6ff3b" stroke-width="3" marker-end="url(#arrowLime)"/>
+  <rect x="1164" y="302" width="168" height="78" rx="15" fill="#17362b" stroke="#b6ff3b"/><text x="1190" y="337" class="node sans">Measure</text><text x="1190" y="361" class="small sans">outcomes again</text>
+  <path d="M1248 394V448" stroke="#6ce7ca" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="1124" y="462" width="208" height="64" rx="15" fill="#203a25" stroke="#b6ff3b"/><text x="1150" y="502" class="node sans">Retain knowledge</text>
+  <path d="M1110 494H1056" stroke="#6ce7ca" stroke-width="3"/>
+  <rect x="894" y="462" width="148" height="64" rx="15" fill="#3a241e" stroke="#ff7a4d"/><text x="920" y="502" class="node sans">Roll back</text>
+  <text x="894" y="573" class="small sans">Improvement is not the release.</text>
+  <text x="894" y="600" class="small sans">The changed outcome must be proven.</text>
+
+  <path d="M1228 540V686C1228 718 1198 738 1162 738H290C250 738 224 712 224 676V640" fill="none" stroke="#6ce7ca" stroke-width="3" stroke-dasharray="10 9" marker-end="url(#arrow)"/>
+  <text x="472" y="730" class="chip mono" fill="#6ce7ca">MEASURED EVIDENCE RE-ENTERS THE LEARNING LOOP</text>
+  <rect x="76" y="674" width="390" height="82" rx="16" fill="#142821" stroke="#ff7a4d" stroke-opacity=".6"/>
+  <text x="104" y="708" class="chip mono" fill="#ff9a74">NON-NEGOTIABLE</text>
+  <text x="104" y="738" class="node sans">Self-improving ≠ self-authorising</text>
+</svg>

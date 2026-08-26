@@ -1,0 +1,192 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:noid:schema:work-definition:0.1",
+  "title": "NOID work definition 0.1",
+  "description": "A public, runtime-neutral description of governed digital work.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "noid_version",
+    "id",
+    "name",
+    "purpose",
+    "outcome",
+    "accountability",
+    "participants",
+    "boundaries",
+    "human_control",
+    "evidence",
+    "lifecycle",
+    "limitations"
+  ],
+  "properties": {
+    "noid_version": {
+      "const": "0.1"
+    },
+    "id": {
+      "$ref": "#/$defs/identifier"
+    },
+    "name": {
+      "$ref": "#/$defs/non_empty_string"
+    },
+    "purpose": {
+      "$ref": "#/$defs/non_empty_string"
+    },
+    "outcome": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["description", "acceptance"],
+      "properties": {
+        "description": {
+          "$ref": "#/$defs/non_empty_string"
+        },
+        "acceptance": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/non_empty_string"
+          }
+        }
+      }
+    },
+    "accountability": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["owner_role", "final_decision"],
+      "properties": {
+        "owner_role": {
+          "$ref": "#/$defs/non_empty_string"
+        },
+        "final_decision": {
+          "$ref": "#/$defs/non_empty_string"
+        }
+      }
+    },
+    "participants": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "$ref": "#/$defs/participant"
+      },
+      "contains": {
+        "type": "object",
+        "required": ["type"],
+        "properties": {
+          "type": {
+            "const": "human"
+          }
+        }
+      }
+    },
+    "boundaries": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["inputs", "permitted", "prohibited"],
+      "properties": {
+        "inputs": {
+          "$ref": "#/$defs/non_empty_string_array"
+        },
+        "permitted": {
+          "$ref": "#/$defs/non_empty_string_array"
+        },
+        "prohibited": {
+          "$ref": "#/$defs/non_empty_string_array"
+        }
+      }
+    },
+    "human_control": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["review", "intervention", "stop"],
+      "properties": {
+        "review": {
+          "$ref": "#/$defs/non_empty_string"
+        },
+        "intervention": {
+          "$ref": "#/$defs/non_empty_string"
+        },
+        "stop": {
+          "$ref": "#/$defs/non_empty_string"
+        }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["record", "purpose"],
+        "properties": {
+          "record": {
+            "$ref": "#/$defs/non_empty_string"
+          },
+          "purpose": {
+            "$ref": "#/$defs/non_empty_string"
+          }
+        }
+      }
+    },
+    "lifecycle": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["state", "review_trigger"],
+      "properties": {
+        "state": {
+          "enum": ["proposed", "usable", "paused", "withdrawn"]
+        },
+        "review_trigger": {
+          "$ref": "#/$defs/non_empty_string"
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/non_empty_string"
+      }
+    }
+  },
+  "$defs": {
+    "non_empty_string": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "identifier": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{2,63}$"
+    },
+    "non_empty_string_array": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/non_empty_string"
+      }
+    },
+    "participant": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "role", "responsibility"],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "type": {
+          "enum": ["human", "digital-worker", "authoritative-service"]
+        },
+        "role": {
+          "$ref": "#/$defs/non_empty_string"
+        },
+        "responsibility": {
+          "$ref": "#/$defs/non_empty_string"
+        }
+      }
+    }
+  }
+}
+

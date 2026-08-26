@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="840" viewBox="0 0 1440 840" role="img" aria-labelledby="title desc">
+  <title id="title">Optimise beyond efficiency</title><desc id="desc">Short-term efficiency and token price appear on the left as an incomplete view. A wider management lens adds human, economic, operational and resource dimensions, leading to enduring organisational capability rather than maximum agent autonomy.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07120f"/><stop offset="1" stop-color="#102c24"/></linearGradient><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#6ce7ca" stroke-opacity=".055"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#6ce7ca"/></marker><style>.sans{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}.mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}.eyebrow{font-size:17px;letter-spacing:4px;font-weight:700;fill:#b6ff3b}.title{font-size:50px;font-weight:850;fill:#f7f9f5}.sub{font-size:21px;fill:#b9c8c2}.label{font-size:14px;letter-spacing:1.8px;font-weight:800}.name{font-size:25px;font-weight:850;fill:#f7f9f5}.text{font-size:17px;fill:#b7c7c0}.big{font-size:34px;font-weight:850;fill:#f7f9f5}</style></defs>
+  <rect width="1440" height="840" rx="30" fill="url(#bg)"/><rect width="1440" height="840" rx="30" fill="url(#grid)"/>
+  <text x="76" y="70" class="eyebrow mono">SUSTAINABLE AI / MANAGEMENT LENS</text><text x="76" y="130" class="title sans">OPTIMISE BEYOND EFFICIENCY.</text><text x="76" y="171" class="sub sans">Token price is useful. It is not an operating model.</text>
+  <rect x="76" y="234" width="336" height="408" rx="24" fill="#2a1815" stroke="#ff7a4d"/>
+  <text x="108" y="276" class="label mono" fill="#ff9a74">THE NARROW VIEW</text><text x="108" y="324" class="big sans">Short-term</text><text x="108" y="365" class="big sans">efficiency</text>
+  <rect x="108" y="410" width="272" height="58" rx="14" fill="#3a241e"/><text x="132" y="446" class="name sans">Autonomy</text>
+  <rect x="108" y="482" width="272" height="58" rx="14" fill="#3a241e"/><text x="132" y="518" class="name sans">Speed</text>
+  <rect x="108" y="554" width="272" height="58" rx="14" fill="#3a241e"/><text x="132" y="590" class="name sans">Token price</text>
+  <path d="M428 438H492" stroke="#6ce7ca" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M558 266H754L812 438L754 610H558L500 438Z" fill="#0d211b" stroke="#6ce7ca" stroke-width="2"/>
+  <text x="656" y="310" text-anchor="middle" class="label mono" fill="#6ce7ca">WIDEN THE LENS</text>
+  <rect x="570" y="350" width="194" height="46" rx="23" fill="#17362b"/><text x="598" y="379" class="name sans">Human</text>
+  <rect x="570" y="410" width="194" height="46" rx="23" fill="#17362b"/><text x="598" y="439" class="name sans">Economic</text>
+  <rect x="570" y="470" width="194" height="46" rx="23" fill="#17362b"/><text x="598" y="499" class="name sans">Operational</text>
+  <rect x="570" y="530" width="194" height="46" rx="23" fill="#17362b"/><text x="598" y="559" class="name sans">Resource</text>
+  <path d="M826 438H906" stroke="#b6ff3b" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="920" y="234" width="444" height="408" rx="24" fill="#17362b" stroke="#b6ff3b" stroke-width="2"/>
+  <text x="952" y="276" class="label mono" fill="#b6ff3b">THE SUSTAINABLE VIEW</text><text x="952" y="326" class="big sans">Enduring</text><text x="952" y="367" class="big sans">organisational</text><text x="952" y="408" class="big sans">capability</text>
+  <line x1="952" y1="448" x2="1332" y2="448" stroke="#42675b"/>
+  <text x="952" y="489" class="text sans">Accepted outcomes at defensible cost</text><text x="952" y="521" class="text sans">Human judgement and learning preserved</text><text x="952" y="553" class="text sans">Exceptions and recovery remain operable</text><text x="952" y="585" class="text sans">Resources stay proportionate to consequence</text>
+  <rect x="398" y="680" width="644" height="72" rx="36" fill="#142821" stroke="#b6ff3b"/><text x="720" y="724" text-anchor="middle" class="name sans">Do not maximise autonomy. Design the whole route.</text>
+  <text x="76" y="812" class="label mono" fill="#8fa89e">A MANAGEMENT LENS / NOT A VALIDATED SCORING OR PRICING STANDARD</text>
+</svg>
