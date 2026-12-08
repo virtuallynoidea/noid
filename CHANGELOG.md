@@ -1,13 +1,54 @@
 # Changelog
 
-## Unreleased v0.1.1 draft
+## Public repository update — 2026-12-09
 
-- Connects the framework to the published Beyond Agents and Agent HR articles.
-- Adds a fictional Finance receiving team, accepted and held hand-offs, and a
-  linked recovery walkthrough.
-- Adds scoped permissions, worker qualification, performance and development
-  records for both fictional teams and extends the related authoring cards.
-- Retains the v0.1 contract and executable refund demo.
+This update extends the NOID `0.1` public framework with fictional
+Harbour Bicycle examples and practical guidance for governing digital work.
+It was published to the repository's main branch. No version tag or GitHub
+Release was created for this update.
+
+### Framework and articles
+
+- Expands the README with the relationship between the published Beyond Agents
+  and Agent HR articles, the NOID framework and its inspectable files.
+- Adds a reading path from the articles to the work definition, team
+  examples, qualification reviews and governance guidance.
+- Extends the language reference with RACI, role-based access control and
+  key performance indicators.
+
+### Teams and trust
+
+- Adds a fictional Finance Reconciliation team alongside the Customer Service
+  refund team, with its own outcome, human decision owners and worker card.
+- Shows an accepted hand-off and a held hand-off. Finance holds the second
+  case when its register read is permitted but the supplied evidence cites
+  an older revision.
+- Adds an enterprise-trust guide and a practical hand-off exercise, including
+  an expired-access receipt that records a denied read and human follow-up.
+
+### Governance, qualification and improvement
+
+- Describes decision rights and scoped permissions for both teams, including
+  the separate Finance register read, worker recommendation and human
+  decision.
+- Adds qualification reviews for the refund reviewer, evidence checker and
+  Finance reconciliation worker, plus a reusable review card.
+- Adds team scorecards and fictional development records covering outcome
+  quality, rework, human effort, hand-backs and controlled improvement.
+- Adds identity and observability guidance for linking a worker, grant,
+  source evidence and human decision across a hand-off.
+- Expands the team, worker and governance templates with fields for
+  permissions, qualification, performance and development.
+- Adds a refund recovery walkthrough showing pause, human hand-back,
+  requalification and return to the same scope after a tool change.
+
+### Contract and demonstration
+
+- Retains the existing NOID `0.1` work schema, refund work definition,
+  deterministic demonstration and validation checks.
+- Keeps the Finance hand-offs and qualification records as fictional
+  explanatory examples. Connected systems remain responsible for enforcing
+  permissions and recording operational evidence.
 
 ## v0.1.0-rc.8 — 2026-08-26
 
