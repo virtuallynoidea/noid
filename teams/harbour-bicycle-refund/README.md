@@ -12,6 +12,27 @@ This team shows the smallest useful NOID workforce:
 Neither digital worker can issue a refund, alter an order or contact a
 customer.
 
+Start at the [team card](TEAM.md) for the worker cards, decision rights,
+role-based permissions, KPI scorecard and development record.
+
+## Follow the team after a change
+
+[The refund recovery walkthrough](../../docs/reference/refund-recovery-example.md)
+follows the same team when a tool update
+removes evidence the workers depend on. It includes a decision-rights
+matrix, scoped tool permissions, performance measures and a worked return
+to service. The example uses illustrative records alongside the existing
+work definition and executable simulation.
+
+## Hand off to Finance
+
+After the service adviser owns and records the customer decision,
+[Finance Reconciliation](../harbour-bicycle-finance-reconciliation/README.md)
+decides whether the transaction matches its register evidence. Follow the
+[accepted hand-off](../harbour-bicycle-finance-reconciliation/handoffs.md#accepted-handoff)
+or the
+[held hand-off](../harbour-bicycle-finance-reconciliation/handoffs.md#held-handoff).
+
 ## Run
 
 From the repository root:
@@ -57,7 +78,8 @@ teams/harbour-bicycle-refund/
 ├── workflows/
 │   └── refund-review.md
 └── governance/
-    └── decision-rights.md
+    ├── decision-rights.md
+    └── performance-and-development.md
 ```
 
 The team references the shared `policy-comparison` skill and

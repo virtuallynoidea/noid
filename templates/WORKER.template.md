@@ -2,7 +2,7 @@
 
 Status: non-normative authoring card  
 Team: `[team id]`  
-Authoritative work definition: `[relative path to work.noid.json]`
+Authoritative work definition: `[relative path to work.noid.json, where used]`
 
 ## Identity
 
@@ -26,6 +26,8 @@ Authoritative work definition: `[relative path to work.noid.json]`
 - Prohibited: `[hard limits]`
 - Non-delegable decisions: `[human-only decisions]`
 - Stop or hand-back condition: `[when the worker must stop]`
+- Role and tool permissions: `[eligible role, tool, action, resource and purpose]`
+- Grant or withdrawal: `[approver, custodian, expiry and effective-state evidence]`
 
 ## Relationships and workflow
 
@@ -48,4 +50,13 @@ Authoritative work definition: `[relative path to work.noid.json]`
 - Evidence supporting use: `[evaluations or observations]`
 - Review trigger: `[date, change, incident or drift condition]`
 - Cost class or boundary: `[measurement expectation]`
+
+## Qualification and development
+
+- Qualification scope: `[worker revision, dependencies, environment and permitted work]`
+- Evaluation: `[routine, exception and access-denied outcomes and review evidence]`
+- Review decision: `[human owner, disposition, limits and next review]`
+- KPIs: `[team scorecard measures and worker contribution]`
+- Development: `[exercise or proposal, evidence, decision and follow-up]`
+- Continuity: `[human fallback and handling of open work]`
 

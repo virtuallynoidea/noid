@@ -24,6 +24,11 @@ A platform-neutral system concept for the management and control layer around
 a digital workforce. NOID does not claim that DWOS is a product supplied by
 this repository.
 
+### KPI — key performance indicator
+
+A defined measure of how the work performs. Record what counts, the
+denominator where applicable, the source, the period and who reviews it.
+
 ### LLM — large language model
 
 One possible model resource used by a digital worker. A model is not the
@@ -40,6 +45,16 @@ A separate VNI product and implementation direction. It is a name, not an
 acronym, and NOID does not depend on it. Its private schemas, catalogue,
 customer material, operating evidence and implementation mechanics are not
 part of this repository.
+
+### RACI — Responsible, Accountable, Consulted and Informed
+
+A map of who does the work, who answers for the decision, who contributes
+input and who needs to know what happened.
+
+### RBAC — role-based access control
+
+Permissions assigned through roles. A case-bound grant can further restrict
+an eligible role to a specific operation, resource, purpose and duration.
 
 ### Seven pillars
 

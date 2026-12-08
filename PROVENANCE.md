@@ -33,6 +33,10 @@ The demonstration in this repository is fictional and was created only for
 the clean-room public framework. Names, organisations, data and situations are not
 intended to represent real entities.
 
+The Harbour Bicycle Finance hand-offs, qualification examples, scorecards and
+development records extend that invented setting. They use synthetic cases
+and evidence references written for this repository.
+
 The `shared/` structure demonstrates a high-level reuse boundary using one
 fictional skill and one fictional read-only tool. It does not publish a private
 catalogue or imply that a reusable component carries authority, trust, access

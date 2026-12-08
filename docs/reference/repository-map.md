@@ -21,7 +21,8 @@ noid/
 ├── schemas/                     # Normative machine-readable work shape
 ├── templates/                   # Non-normative public authoring cards
 ├── teams/                       # Outcome-specific work and participants
-│   └── harbour-bicycle-refund/  # One fictional end-to-end team
+│   ├── harbour-bicycle-refund/  # Refund team and runnable demo
+│   └── harbour-bicycle-finance-reconciliation/ # Finance team, controls and worked hand-offs
 ├── shared/                      # Reusable, non-normative reference cards
 │   ├── workers/
 │   ├── skills/
@@ -53,7 +54,15 @@ For NOID `0.1`:
 If an explanatory card conflicts with `work.noid.json`, the work definition
 wins and the card must be corrected.
 
-Team-local files bind an outcome, owner, participants, authority and evidence.
+Team-local files describe an outcome, owner, participants, authority and
+evidence. The [refund team](../../teams/harbour-bicycle-refund/README.md)
+has a v0.1 work definition. The
+[Finance team](../../teams/harbour-bicycle-finance-reconciliation/README.md)
+uses explanatory records to show how evidence crosses the team boundary.
+Both teams start at `TEAM.md`. Follow `workers/` for role, authority and
+qualification. Follow `governance/decision-rights.md` for decision ownership
+and scoped permissions and `governance/performance-and-development.md` for
+the KPI definitions and a worked improvement record.
 Shared files describe reusable references; they do not carry standing access,
 trust or permission from one team to another.
 

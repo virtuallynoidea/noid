@@ -1,7 +1,7 @@
 # Governance: [team or work name]
 
 Status: non-normative authoring card  
-Authoritative work definition: `[relative path to work.noid.json]`
+Authoritative work definition: `[relative path to work.noid.json, where used]`
 
 ## Ownership and decision rights
 
@@ -14,6 +14,8 @@ Authoritative work definition: `[relative path to work.noid.json]`
 ## Authority and human control
 
 - Maximum declared authority: `[bounded authority]`
+- Role permissions: `[role, interface, action, resource and conditions]`
+- Effective grant: `[approving owner, custodian, expiry, verification and withdrawal]`
 - Mandatory review points: `[gates]`
 - Intervention path: `[how a human redirects the work]`
 - Stop and withdrawal path: `[how new work is prevented]`
@@ -34,4 +36,5 @@ Authoritative work definition: `[relative path to work.noid.json]`
 - Change approval owner: `[human role]`
 - Rollback or withdrawal owner: `[human role]`
 - Learning rule: feedback creates a proposal, never silent live change.
+- Performance and development: `[scorecard, qualification review and change records]`
 

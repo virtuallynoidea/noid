@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased v0.1.1 draft
+
+- Connects the framework to the published Beyond Agents and Agent HR articles.
+- Adds a fictional Finance receiving team, accepted and held hand-offs, and a
+  linked recovery walkthrough.
+- Adds scoped permissions, worker qualification, performance and development
+  records for both fictional teams and extends the related authoring cards.
+- Retains the v0.1 contract and executable refund demo.
+
 ## v0.1.0-rc.8 — 2026-08-26
 
 Initial public release candidate.

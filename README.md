@@ -13,17 +13,23 @@
   Define the outcome. Bound the authority. Keep accountability human.
 </p>
 
+> **Your agent can act. Can your organisation explain why it was allowed to?**
+
 <p align="center">
+  <strong>Jump to a section</strong><br>
   <a href="#why-noid">Why NOID</a> ·
   <a href="#meet-the-smallest-useful-workforce">The demo</a> ·
+  <a href="#the-monday-after-the-demo">Recovery</a> ·
+  <a href="#when-the-work-crosses-teams">Between teams</a> ·
   <a href="#the-noid-framework">The framework</a> ·
   <a href="#progressive-trust-autonomy-is-earned-for-the-work">Trust</a> ·
+  <a href="#the-management-layer-around-the-agent">Governance</a> ·
+  <a href="#qualify-and-review-the-worker">Agent HR</a> ·
   <a href="#continuous-learning-without-uncontrolled-self-modification">Learning</a> ·
   <a href="#token-cost-is-not-agent-cost">Economics</a> ·
-  <a href="#see-the-framework-as-files">Explore the files</a>
+  <a href="#see-the-framework-as-files">Explore the files</a> ·
+  <a href="docs/reference/reading-paths.md">Articles and examples</a>
 </p>
-
-> **Your agent can act. Can your organisation explain why it was allowed to?**
 
 A prompt can make an agent useful.  
 A model can make it capable.  
@@ -139,6 +145,42 @@ That limitation is the point.
   <img src="docs/assets/noid-smallest-workforce.svg" alt="The fictional refund case moves through two bounded digital workers: a refund reviewer prepares and an evidence checker challenges. An accountable service adviser makes the decision, an authoritative order register transacts only after that decision, and one evidence receipt captures the recommendation, challenge, human decision and outcome." width="100%">
 </p>
 
+### The Monday after the demo
+
+The order reader changes. The new version needs approval, and a test lookup
+can no longer verify the returned helmet. The refund reviewer holds
+its recommendation, the evidence checker records the gap, and the service
+adviser takes the case back. Before the workers resume this activity, the
+service manager reviews fresh evidence and approves the same limited scope
+for the corrected tool version.
+
+[**Walk through the refund recovery example**](docs/reference/refund-recovery-example.md)
+to see who makes each decision, what each worker may do, how the team measures
+performance, and what it takes to restore authority after a change. Use the
+[governed work guide](docs/reference/governed-work-review.md) to ask the same
+questions of your own team.
+
+### When the work crosses teams
+
+At Harbour Bicycle, Customer Service owns the customer's refund decision.
+Finance owns whether the transaction reconciles. The hand-off carries enough
+evidence for Finance to make its own decision. Finance reads the assigned
+transaction under a separate, case-bound grant and records its own outcome.
+
+| Follow the hand-off | What Finance does |
+| --- | --- |
+| [Accepted hand-off](teams/harbour-bicycle-finance-reconciliation/handoffs.md#accepted-handoff) | Confirms the current transaction matches the evidence, closes its task and sends back a receipt. |
+| [Held hand-off](teams/harbour-bicycle-finance-reconciliation/handoffs.md#held-handoff) | Keeps its task open when the hand-off cites an older revision and asks Customer Service for fresh evidence. |
+
+[**See why Finance held the case**](teams/harbour-bicycle-finance-reconciliation/handoffs.md#held-handoff)
+→ [Inspect the permissions](teams/harbour-bicycle-finance-reconciliation/governance/decision-rights.md#role-based-access-and-case-scope)
+→ [Try it on your own hand-off](docs/reference/governed-work-review.md#try-noid-on-one-hand-off)
+
+Start with the [Customer Service team](teams/harbour-bicycle-refund/README.md)
+to see how the refund is reviewed. See the
+[Finance team](teams/harbour-bicycle-finance-reconciliation/README.md) for the
+receiving team's permissions and decision rights.
+
 ---
 
 ## The NOID framework
@@ -163,7 +205,8 @@ visible as files:
   <img src="docs/assets/noid-repository-map.svg" alt="The public NOID repository is organised into story, contract, proof and trust paths. Teams bind outcome-specific workers and controls, shared components expose reusable reference cards, and private prompts, rosters, memory, customer context, scoring, runtime controls and deployment topology stay outside the published tree." width="100%">
 </p>
 
-This is the structure intended for the clean public repository:
+The repository brings two Harbour Bicycle teams together around a shared
+body of guidance. Each has a separate outcome and decision owner.
 
 ```text
 noid/
@@ -171,7 +214,7 @@ noid/
 ├── .github/                     # Read-only CI and contribution templates
 ├── docs/
 │   ├── concepts/                # Public design explanations
-│   ├── reference/               # Glossary, object and repository maps
+│   ├── reference/               # Trust, governance, identity, Agent HR and reading paths
 │   ├── assets/                  # Original public diagrams
 │   ├── decisions/               # Public-contract decisions
 │   └── release/                 # Release-integrity requirements
@@ -179,13 +222,20 @@ noid/
 ├── schemas/                     # Normative machine-readable work shape
 ├── templates/                   # Non-normative public authoring cards
 ├── teams/                       # Outcome-specific workforce definitions
-│   └── harbour-bicycle-refund/
-│       ├── work.noid.json       # Authoritative v0.1 work definition
-│       ├── TEAM.md              # Human-readable team card
-│       ├── workers/             # Team-bound worker identities
-│       ├── skills/              # Team-local capability methods
-│       ├── workflows/           # Hand-offs, gates and exceptions
-│       └── governance/          # Ownership and decision rights
+│   ├── harbour-bicycle-refund/   # Customer Service owns the refund
+│   │   ├── README.md            # Team entry and executable demo
+│   │   ├── work.noid.json       # Authoritative v0.1 work definition
+│   │   ├── TEAM.md              # Human-readable team card
+│   │   ├── workers/             # Refund reviewer and evidence checker
+│   │   ├── skills/              # Team-local capability methods
+│   │   ├── workflows/           # Hand-offs, gates and exceptions
+│   │   └── governance/          # Decisions, grants, KPIs and development
+│   └── harbour-bicycle-finance-reconciliation/
+│       ├── README.md            # Finance entry point
+│       ├── TEAM.md              # Receiving team and accountable owner
+│       ├── workers/             # Finance reconciliation worker
+│       ├── governance/          # Decisions, grants, KPIs and development
+│       └── handoffs.md          # Accepted and held hand-offs with fictional receipts
 ├── shared/                      # Reusable, non-normative references
 │   ├── workers/                 # Worker-blueprint guidance
 │   ├── skills/                  # Reusable capability methods
@@ -196,12 +246,20 @@ noid/
 ├── GOVERNANCE.md                # How the public specification changes
 ├── SECURITY.md                  # Reporting and enforcement boundary
 ├── PROVENANCE.md                # Clean-room origin and exclusions
-├── LICENSE + LICENSES/          # Proposed licence scopes and legal texts
+├── LICENSE + LICENSES/          # Licence scopes and legal texts
 └── CHANGELOG.md                 # Contract and candidate history
 ```
 
 **Teams bind the work.** Each team names its outcome, accountable owner,
 participants, authority, local components, human-control route and evidence.
+
+Open the [Customer Service team card](teams/harbour-bicycle-refund/TEAM.md)
+or the [Finance team card](teams/harbour-bicycle-finance-reconciliation/TEAM.md).
+From either card, follow the worker to its scoped permissions, qualification
+and development exercise. Follow the governance links for the decision
+owner, how the team counts performance, and which evidence supports a change.
+Then compare the [two Finance decisions](teams/harbour-bicycle-finance-reconciliation/handoffs.md)
+or [try the same review on one of your own hand-offs](docs/reference/governed-work-review.md#try-noid-on-one-hand-off).
 
 **Shared components support reuse.** A team must still bind an exact version,
 owner, scope and authority. Shared never means globally trusted or silently
@@ -234,6 +292,14 @@ context the organisation owns.
 
 Context inherits downward. Evidence travels upward. Any exception to the
 declared boundary should be explicit, reviewable and temporary.
+
+At Harbour Bicycle, the refund policy sets the rules. Customer Service and
+Finance each own a part of the work. The worker's role defines its
+contribution. The case supplies one assigned transaction and its read scope.
+The resulting evidence records which revision was used and who decided.
+Compare the [Finance reconciliation workflow](teams/harbour-bicycle-finance-reconciliation/README.md)
+with its [decision receipts](teams/harbour-bicycle-finance-reconciliation/handoffs.md)
+to see what stays with each team and what crosses the boundary.
 
 ---
 
@@ -277,6 +343,12 @@ NOID uses five questions to make a digital worker's identity reviewable:
 | **Authority** | What may I do, what must I never do and which tools may I use? |
 | **Relationships** | Who owns the outcome, who reviews my work and where does escalation go? |
 | **Operating state** | Which version am I, what evidence supports my use, what is my lifecycle state and where does my trust apply? |
+
+At runtime the platform authenticates the workload. The tool checks that
+identity against the action, resource and current grant. The accountable
+reviewer has a separately verified identity. The
+[identity and observability guide](docs/reference/identity-and-observability.md)
+follows these records through one Finance transaction.
 
 ---
 
@@ -331,6 +403,14 @@ successes should not average away a small number of severe failures.
 More autonomy should require better evidence, not merely more time or a more
 capable model. A worker that has not earned reliance gets more supervision—not
 more freedom.
+
+The [held Finance hand-off](teams/harbour-bicycle-finance-reconciliation/handoffs.md#held-handoff)
+shows why these checks are separate. Finance has permission to read the
+transaction, and the amount matches. The hand-off cites an older revision,
+so the reviewer holds reconciliation. Under the same permission model,
+current evidence supports the [accepted hand-off](teams/harbour-bicycle-finance-reconciliation/handoffs.md#accepted-handoff).
+The [enterprise trust guide](docs/reference/enterprise-trust.md) applies
+confidence, trust and assurance to both receipts.
 
 ---
 
@@ -389,6 +469,12 @@ One file does not solve these disciplines. Governance still defines decision
 rights; security enforces least privilege; connected systems implement stop
 paths; and accountable people operate and recover the service.
 
+At Harbour Bicycle, the adviser decides the refund. The Finance reviewer
+closes reconciliation. The Finance manager approves read scope and the
+register custodian applies or withdraws it. Follow the
+[decision-rights guide](docs/reference/governance-and-decision-rights.md)
+for the owners, records and point-of-action checks behind those decisions.
+
 ### Security includes recovery
 
 A secure digital workforce must be able to prevent, detect, contain, revoke,
@@ -417,6 +503,18 @@ An approved framework does not certify a worker. A trusted worker does not
 automatically qualify a changed capability. A successful evaluation does not
 prove a live outcome.
 
+### Qualify and review the worker
+
+[Agent HR: The Lifecycle of a Digital Worker](https://virtuallynoidea.com/writing/agent-hr-the-lifecycle-of-a-digital-worker/)
+asks what work you would hand over, what evidence supports that decision and
+who takes over if the worker stops. The
+[Harbour Bicycle qualification cards](docs/reference/agent-hr-qualification.md)
+link to the worked reviews in all three worker cards. Customer Service
+requalifies the affected roles after a tool change. Finance keeps its
+existing scope after correctly identifying stale
+evidence. Use the [blank card](docs/reference/worker-qualification-card.md) to
+record the reviewed version, scope, evidence, hand-back owner and next review.
+
 ---
 
 ## Continuous learning without uncontrolled self-modification
@@ -436,6 +534,11 @@ different states and should leave different evidence.
 
 A useful local lesson becomes organisational knowledge only after evaluation,
 approval, controlled promotion and remeasurement.
+
+See the [refund team's recovery and follow-up](teams/harbour-bicycle-refund/governance/performance-and-development.md#development-record)
+and the [Finance team's proposed change](teams/harbour-bicycle-finance-reconciliation/governance/performance-and-development.md#development-record).
+One records a same-scope return to work and a pending measurement. The other
+shows an improvement proposal awaiting evaluation.
 
 ---
 
@@ -503,6 +606,12 @@ The evidence receipt connects the definition, worker result, human decision
 and accepted outcome so that trust, economics and learning can examine the same
 record.
 
+The [worked Finance trace](docs/reference/identity-and-observability.md#reconstruct-the-finance-hold)
+links intake, the grant check, the source revision and the human decision.
+It also gives a reviewer a starting point for spotting missing evidence:
+an empty queue, a failed read and an unavailable signal call for different
+responses.
+
 ### Performance has an address
 
 Digital performance should be reviewed for a specific worker, capability,
@@ -562,9 +671,16 @@ implementation to understand or use its public contract.
 | **Seven pillars** | The proposed operating-model structure around governance, economics, lifecycle, operations, learning and assurance | Proposition-level concepts; private control mechanics remain out |
 | **DWOS** | The platform-neutral system concept an organisation could operate around the workforce | A concept, not a product delivered by this repository |
 | **Primitives** | A separate VNI product and implementation direction | Not required by NOID; no private catalogue, schema or implementation is copied here |
-| **Beyond Agents** | The VNI thought-leadership stream developing the wider operating-model argument | A conceptual source, not implementation or production proof |
+| **[Beyond Agents](https://virtuallynoidea.com/writing/beyond-agents-why-your-ai-strategy-needs-an-operating-system/)** | The VNI thought-leadership stream developing the wider operating-model argument | The case for managing sustained digital work |
 
-The relationship is conceptual. NOID remains useful without the other layers.
+The article explains why an organisation needs an operating model when
+software takes on sustained responsibility. NOID makes one piece of that
+model inspectable at a time: the outcome, delegated authority, human
+decisions and required evidence. The operating organisation owns those
+decisions. Its [connected systems](spec/runtime-boundary.md) enforce them and
+record what happened. The [article-to-example map](docs/reference/reading-paths.md)
+connects the published series to the work definitions, hand-offs and cards
+that let readers try the ideas.
 
 ---
 
@@ -595,42 +711,21 @@ than one giant agent configuration:
 ```text
 Story       → README and public concepts
 Contract    → specification and one machine-readable work schema
-Proof       → synthetic team, executable demonstration and evidence receipt
+Proof       → executable refund demo and worked cross-team hand-offs
 Trust       → limits, governance, security, provenance and validation
 ```
 
-The fictional refund team applies the public vocabulary while referencing a
-small shared layer:
-
-```text
-teams/harbour-bicycle-refund/
-├── README.md                      # how to inspect and run the team
-├── TEAM.md                        # outcome, owner and participants
-├── work.noid.json                 # authoritative v0.1 work definition
-├── case.json                      # invented input
-├── expected-output.json           # expected evidence receipt
-├── run_demo.py                    # transparent simulation
-├── workers/
-│   ├── refund-reviewer.md
-│   └── evidence-checker.md
-├── skills/evidence-challenge.md   # team-local method
-├── workflows/refund-review.md
-└── governance/decision-rights.md
-
-shared/
-├── workers/README.md               # reuse without inherited authority
-├── skills/policy-comparison.md     # referenced by the team
-├── tools/fictional-record-reader.md
-├── workflows/README.md
-└── governance/README.md
-```
+The framework section above shows the folders for both teams and their
+shared references. The links below take you into the files.
 
 Start with the [repository map](docs/reference/repository-map.md), inspect the
 [framework object model](docs/concepts/framework-and-object-model.md), open the
 [worker anatomy](docs/reference/worker-anatomy.md), then compare the
 [blank templates](templates/) with the
-[completed synthetic team](teams/harbour-bicycle-refund/) and its
-[shared public components](shared/).
+[refund team](teams/harbour-bicycle-refund/) and its
+[shared public components](shared/). Use the
+[Finance hand-offs](teams/harbour-bicycle-finance-reconciliation/handoffs.md)
+to challenge the evidence and decision rights at the team boundary.
 
 The cards are not prompts, live configuration or additional authority. For
 NOID `0.1`, `work.noid.json` remains the only machine-readable work contract.
@@ -681,7 +776,7 @@ scheme, security product, runtime or industry standard. Its structural
 validator and fictional demo check the declared public shape; they do not
 prove safe operation, compliance or economic value.
 
-The exact release state is recorded in the repository's tags and releases.
+See the [changelog](CHANGELOG.md) for the work contract's history.
 
 ---
 

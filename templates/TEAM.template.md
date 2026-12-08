@@ -1,7 +1,7 @@
 # Team: [readable name]
 
 Status: non-normative authoring card  
-Authoritative work definition: `[relative path to work.noid.json]`
+Authoritative work definition: `[relative path to work.noid.json, where used]`
 
 ## Identity
 
@@ -42,4 +42,11 @@ Authoritative work definition: `[relative path to work.noid.json]`
 - Exception owner: `[human role]`
 - Stop path: `[how the work is paused or withdrawn]`
 - Review trigger: `[date, change, incident or evidence condition]`
+
+## Governance and development
+
+- Decision rights and scoped role permissions: `[team governance record]`
+- Scorecard: `[measures, denominators, evidence, review period and owner]`
+- Worker qualification: `[worker cards and review evidence]`
+- Development: `[observation, proposed change, evaluation, owner decision, follow-up and fallback]`
 
